@@ -1,0 +1,178 @@
+/* =====================================================================
+   人の手で作った感じに寄せる上書き（全ページの最後に読み込む）
+   - AIっぽさの元：英語の大文字ラベル、細長い見出し書体、等幅数字、
+     全部同じ枠のカード、オレンジのバッジ、黒×オレンジのネオン感
+   - ここでやること：見出しは明朝、英語ラベルは消す、カードの枠を外す、
+     色は「生成り・墨・朱」の3つに絞る、強調は蛍光ペン風の下線
+   ===================================================================== */
+:root{
+  --paper:#12110f;
+  --bg:#12110f;
+  --surface:#1a1815;
+  --card:#1a1815;
+  --text:#ebe4d6;
+  --ink:#ebe4d6;
+  --muted:#a39b8b;
+  --border:#34302a;
+  --rule:#4a443b;
+  --brand:#ebe4d6;
+  --buy:#e2583a;          /* 朱。購入ボタンと、ごく小さな印だけに使う */
+  --buy-600:#c94a2e;
+  --marker:rgba(214,176,74,.38); /* 蛍光ペン（くすんだ黄） */
+  --radius:3px;
+  --font-head:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --font-num:var(--font-body);
+}
+
+body{letter-spacing:.02em;line-height:1.85}
+::selection{background:var(--marker);color:var(--text)}
+
+/* ---- 見出し：明朝で、太すぎない ---- */
+h1,h2,h3,
+.list-hero h1,.cmp h1,.blog-post h1,.hero h1,
+.prose .rp-catch{
+  font-family:var(--font-head);
+  font-weight:700;
+  letter-spacing:.03em;
+}
+h1{font-weight:900}
+
+/* 数字は本文と同じ書体で、桁だけそろえる（等幅フォントは使わない） */
+.num,.kpi .val,.shoe-card__score,.cmp-head__score b,.hero-score strong,
+.score-bars b,.blog-card time,.blog-post__date,.prose .rp-stat b,.cmp-en{
+  font-family:var(--font-body);
+  font-variant-numeric:tabular-nums;
+  letter-spacing:0;
+}
+
+/* ---- ロゴ：大文字の細長い書体をやめて、明朝の小文字まじり ---- */
+.site-brand,.logo{
+  font-family:var(--font-head);
+  font-size:1.45rem;
+  font-weight:900;
+  letter-spacing:.04em;
+  text-transform:none;
+}
+
+/* ---- ナビ：太い罫線を細く ---- */
+.nav{border-bottom:1px solid var(--rule)}
+.footer{border-top:1px solid var(--rule)}
+.blog-section{border-top:1px solid var(--rule)}
+
+/* ---- 英語の大文字ラベルを消す／静かにする ---- */
+.prose h2[data-en]::before{content:none !important;display:none !important}
+.prose .rp-kicker,.cmp-kicker,.lab-kicker,.blog-card__category,
+.shoe-card__brand,.hero-brand{
+  color:var(--muted) !important;
+  font-family:var(--font-body) !important;
+  font-size:.8125rem !important;
+  font-weight:500 !important;
+  letter-spacing:.04em !important;
+  text-transform:none !important;
+}
+
+/* ---- 記事の見出し：上に英語を置く代わりに、蛍光ペンの下線（行ごとに引ける太い下線で） ---- */
+.prose h2{
+  margin-top:2.6rem;
+  padding:0 !important;
+  border:0 !important;
+  text-decoration-line:underline;
+  text-decoration-color:var(--marker);
+  text-decoration-thickness:.42em;
+  text-underline-offset:-.22em;
+  text-decoration-skip-ink:none;
+}
+.prose .rp-summary h2{text-decoration:none}
+/* 本文中の太字にも同じ下線 */
+.prose strong{
+  text-decoration:underline;
+  text-decoration-color:var(--marker);
+  text-decoration-thickness:.4em;
+  text-underline-offset:-.2em;
+  text-decoration-skip-ink:none;
+}
+
+/* ---- シューズ一覧のカード：枠と塗りを外して、写真と文字だけに ---- */
+.shoe-grid{gap:34px 22px}
+.shoe-card{
+  border:0;
+  background:transparent;
+  overflow:visible;
+}
+.shoe-card:hover{border:0}
+.shoe-card__media{border:0;border-radius:var(--radius);overflow:hidden}
+.shoe-card:hover .shoe-card__media img{transform:scale(1.03)}
+.shoe-card__media img{transition:transform .25s ease}
+.shoe-card__body{padding:12px 2px 0}
+.shoe-card h3{font-family:var(--font-head);font-size:1.0625rem}
+.shoe-card__score{font-size:1.5rem;font-weight:700}
+/* 「レビュー記事」：オレンジの札をやめて、写真の下の小さな手書き風の印に */
+.shoe-card__tag{
+  top:auto;
+  bottom:8px;
+  left:8px;
+  padding:.1rem .45rem;
+  background:rgba(18,17,15,.82);
+  color:var(--text);
+  font-size:.75rem;
+  font-weight:500;
+  letter-spacing:.04em;
+  border-radius:var(--radius);
+}
+.shoe-card__tag::before{content:"✎ ";color:var(--buy)}
+.score-bar{height:4px;border-radius:2px}
+.score-bar i{background:var(--muted)}
+/* 「購入候補に入れる」：毎回の太い枠ボタンをやめて、文字のリンクに */
+.wish-btn{
+  align-self:flex-start;
+  margin:10px 2px 0;
+  padding:.2rem 0;
+  border:0;
+  border-bottom:1px solid var(--rule);
+  border-radius:0;
+  color:var(--muted);
+  font-weight:500;
+}
+.wish-btn::before{content:"＋ "}
+.wish-btn:hover{background:transparent;color:var(--text);border-bottom-color:var(--text)}
+
+/* ---- ブログのカード：同じく枠を外す ---- */
+.blog-grid{gap:34px 22px}
+.blog-card{border:0;background:transparent;overflow:visible}
+.blog-card:hover{border:0}
+.blog-card img{border:0;border-radius:var(--radius)}
+.blog-card__body{padding:12px 2px 0}
+.blog-card h3{font-family:var(--font-head)}
+.blog-card:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+
+/* ---- 記事の部品：枠だらけを減らす ---- */
+.prose .rp-hero{border:0 !important;background:transparent !important;padding-left:0 !important;padding-right:0 !important}
+.prose .rp-catch{font-size:1.75rem;line-height:1.5}
+.prose .rp-stats{gap:0 !important;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.prose .rp-stat{border:0 !important;background:transparent !important;border-right:1px dashed var(--border) !important}
+.prose .rp-stat:last-child{border-right:0 !important}
+.prose .rp-callout{border:0 !important;border-left:3px solid var(--marker) !important;background:transparent !important}
+.prose .rp-chart,.prose .rp-spec,.prose .rp-warn{box-shadow:none}
+.prose .rp-summary{background:transparent !important;color:var(--text) !important;border:1px solid var(--rule) !important;border-left:4px solid var(--buy) !important}
+.prose .rp-summary *{color:var(--text) !important}
+.prose .rp-source{border-top:1px dashed var(--border)}
+
+/* ---- ボタン：角を少しだけ丸く、主張を弱める ---- */
+.btn{border-width:1px;font-weight:600}
+.btn.buy{box-shadow:0 2px 0 var(--buy-600)}
+.nav-login{border-width:1px;font-weight:500}
+
+/* ---- 比較ページ ---- */
+.cmp-head{border-top-width:3px}
+.cmp-scene{background:transparent}
+
+/* スマホ */
+@media (max-width:560px){
+  .shoe-grid,.blog-grid{gap:28px 14px}
+  .prose .rp-catch{font-size:1.45rem}
+  .site-brand,.logo{font-size:1.3rem}
+}
+
+/* グラフや表の枠は細く・目立たなく */
+.prose .rp-chart,.prose .rp-spec,.prose .rp-warn,.prose .rp-table{border-color:var(--border) !important;background:transparent !important}
+.prose .rp-chart h3{font-family:var(--font-head)}
