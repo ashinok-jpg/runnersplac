@@ -3052,6 +3052,428 @@ hostComment : {
       null
     ]
   },
+  // 後継モデル 第2弾（2026-11-29 追加）。価格は各社の日本公式ストアで確認
+  {
+    "id": "trabuco14",
+    "name": "TRABUCO 14",
+    "image": "/images/no-photo.svg",
+    "price": 17600,
+    "brand": "ASICS",
+    "category": "トレイル",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "trabucomax5",
+    "name": "Trabuco Max 5",
+    "image": "/images/no-photo.svg",
+    "price": 19800,
+    "brand": "ASICS",
+    "category": "トレイル",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "gt100015",
+    "name": "GT-1000 15",
+    "image": "/images/no-photo.svg",
+    "price": 13200,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "hyperspeed6",
+    "name": "HYPER SPEED 6",
+    "image": "/images/no-photo.svg",
+    "price": 12100,
+    "brand": "ASICS",
+    "category": "レース",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "noosatri16",
+    "name": "NOOSA TRI 16",
+    "image": "/images/no-photo.svg",
+    "price": 16500,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "glideridemax2",
+    "name": "GLIDERIDE MAX 2",
+    "image": "/images/no-photo.svg",
+    "price": 19800,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "pegasusplus2",
+    "name": "PEGASUS PLUS 2",
+    "image": "/images/no-photo.svg",
+    "price": 22000,
+    "brand": "NIKE",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "winflo12",
+    "name": "WINFLO 12",
+    "image": "/images/no-photo.svg",
+    "price": 13200,
+    "brand": "NIKE",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "revolution8",
+    "name": "REVOLUTION 8",
+    "image": "/images/no-photo.svg",
+    "price": 7700,
+    "brand": "NIKE",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "downshifter14",
+    "name": "DOWNSHIFTER 14",
+    "image": "/images/no-photo.svg",
+    "price": 9900,
+    "brand": "NIKE",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "x860v15",
+    "name": "Fresh Foam X 860 v15",
+    "image": "/images/no-photo.svg",
+    "price": 17930,
+    "brand": "New Balance",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "hierrov9",
+    "name": "Fresh Foam X Hierro v9",
+    "image": "/images/no-photo.svg",
+    "price": 19800,
+    "brand": "New Balance",
+    "category": "トレイル",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "wavesky9",
+    "name": "WAVE SKY 9",
+    "image": "/images/no-photo.svg",
+    "price": 20900,
+    "brand": "Mizuno",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "waveinspire22",
+    "name": "WAVE INSPIRE 22",
+    "image": "/images/no-photo.svg",
+    "drop": 10,
+    "price": 16500,
+    "brand": "Mizuno",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "waveprophecy15",
+    "name": "WAVE PROPHECY 15",
+    "image": "/images/no-photo.svg",
+    "price": 26400,
+    "brand": "Mizuno",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "neozen2",
+    "name": "MIZUNO NEO ZEN 2",
+    "image": "/images/no-photo.svg",
+    "price": 17600,
+    "brand": "Mizuno",
+    "category": "スピード",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "maximizer27",
+    "name": "MAXIMIZER 27",
+    "image": "/images/no-photo.svg",
+    "price": 6490,
+    "brand": "Mizuno",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "esperunzer3",
+    "name": "ESPERUNZER 3",
+    "image": "/images/no-photo.svg",
+    "price": 6930,
+    "brand": "Mizuno",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fast_r_nitro_elite_3",
+    "name": "FAST-R Nitro Elite 3",
+    "image": "/images/no-photo.svg",
+    "price": 38500,
+    "brand": "PUMA",
+    "category": "レース",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "magmax_nitro_2",
+    "name": "MagMax Nitro 2",
+    "image": "/images/no-photo.svg",
+    "price": 22000,
+    "brand": "PUMA",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "speedgoat7",
+    "name": "SPEEDGOAT 7",
+    "image": "/images/no-photo.svg",
+    "price": 23100,
+    "brand": "HOKA",
+    "category": "トレイル",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
   // ほか追加したいだけ増やしてOK
 ];
 
