@@ -89,10 +89,10 @@
         </div>
         <dl class="hero-spec">
           <div><dt>価格</dt><dd><%= shoe.price != null ? "¥" + shoe.price.toLocaleString() : "国内未定" %></dd></div>
-          <div><dt>重量</dt><dd><%= shoe.weight %>g</dd></div>
-          <div><dt>オフセット</dt><dd><%= shoe.offset %></dd></div>
-          <div><dt>用途</dt><dd><%= shoe.purpose %></dd></div>
-          <div class="hero-spec__wide"><dt>ミッドソール</dt><dd><%= shoe.midsole %></dd></div>
+          <div><dt>重量</dt><dd><%= shoe.weight != null ? shoe.weight + "g" : "—" %></dd></div>
+          <div><dt>オフセット</dt><dd><%= shoe.offset || "—" %></dd></div>
+          <div><dt>用途</dt><dd><%= shoe.purpose || shoe.category || "—" %></dd></div>
+          <div class="hero-spec__wide"><dt>ミッドソール</dt><dd><%= shoe.midsole || "—" %></dd></div>
         </dl>
         <% if (shoe.buyUrl) { %>
           <a class="buy-btn" href="<%= shoe.buyUrl %>" target="_blank" rel="noopener noreferrer">購入ページへ</a>

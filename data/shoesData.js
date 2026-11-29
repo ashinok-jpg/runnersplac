@@ -2533,6 +2533,525 @@ hostComment : {
     "brand": "Nike",
     "chartData": [null, null, null, null, null, null, null, null, null, null]
   },
+  // 後継モデル（2026-11-29 追加）。計測データがまだないので点数なし。数字は公式・報道で確認できたものだけ
+  {
+    "id": "gelkayano33",
+    "name": "GEL-KAYANO 33",
+    "image": "/images/no-photo.svg",
+    "price": 22000,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "gelnimbus28",
+    "name": "GEL-NIMBUS 28",
+    "image": "/images/no-photo.svg",
+    "midsole": "FF BLAST PLUS + PureGEL",
+    "price": 22000,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "gelcumulus28",
+    "name": "GEL-CUMULUS 28",
+    "image": "/images/no-photo.svg",
+    "midsole": "FF BLAST MAX + PureGEL",
+    "price": 16500,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "superblast3",
+    "name": "SUPERBLAST 3",
+    "image": "/images/no-photo.svg",
+    "midsole": "FF LEAP",
+    "offset": "38.5/46.5",
+    "price": 26400,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "gt200015",
+    "name": "GT-2000 15",
+    "image": "/images/no-photo.svg",
+    "price": 16500,
+    "brand": "ASICS",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "magicspeed5",
+    "name": "MAGIC SPEED 5",
+    "image": "/images/no-photo.svg",
+    "midsole": "FF LEAP + FF BLAST PLUS + カーボンプレート",
+    "price": 19800,
+    "brand": "ASICS",
+    "category": "スピード",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "pegasus42",
+    "name": "PEGASUS 42",
+    "image": "/images/no-photo.svg",
+    "price": 17600,
+    "brand": "NIKE",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "x1080v15",
+    "name": "1080 v15",
+    "image": "/images/no-photo.svg",
+    "midsole": "INFINION",
+    "price": 22000,
+    "brand": "New Balance",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "elitev6",
+    "name": "FuelCell SuperComp ELITE v6",
+    "image": "/images/no-photo.svg",
+    "midsole": "Infinion + カーボンプレート",
+    "price": 31900,
+    "brand": "New Balance",
+    "category": "レース",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "neovista3",
+    "name": "NEO VISTA 3",
+    "image": "/images/no-photo.svg",
+    "price": 24200,
+    "brand": "Mizuno",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "rebellionflash3",
+    "name": "WAVE REBELLION FLASH 3",
+    "image": "/images/no-photo.svg",
+    "price": 20900,
+    "brand": "Mizuno",
+    "category": "スピード",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "clifton11",
+    "name": "Clifton 11",
+    "image": "/images/no-photo.svg",
+    "price": 19800,
+    "brand": "hoka",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mach7",
+    "name": "Mach 7",
+    "image": "/images/no-photo.svg",
+    "midsole": "スーパークリティカルEVA",
+    "price": 17600,
+    "brand": "hoka",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "rocketx3",
+    "name": "Rocket X 3",
+    "image": "/images/no-photo.svg",
+    "midsole": "PEBA + カーボンプレート",
+    "price": 30800,
+    "brand": "hoka",
+    "category": "レース",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cloudmonster3",
+    "name": "Cloudmonster 3",
+    "image": "/images/no-photo.svg",
+    "weight": 295,
+    "drop": 6,
+    "price": 24200,
+    "brand": "on",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cloudmonster3hyper",
+    "name": "Cloudmonster 3 Hyper",
+    "image": "/images/no-photo.svg",
+    "midsole": "Helion HF",
+    "price": 27500,
+    "brand": "on",
+    "category": "スピード",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cloudboomstrike2",
+    "name": "Cloudboom Strike 2",
+    "image": "/images/no-photo.svg",
+    "weight": 191,
+    "midsole": "Helion HF + カーボンSpeedboard",
+    "price": 35200,
+    "brand": "on",
+    "category": "レース",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cloud6",
+    "name": "Cloud 6",
+    "image": "/images/no-photo.svg",
+    "price": 19800,
+    "brand": "on",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cloudflow5",
+    "name": "Cloudflow 5",
+    "image": "/images/no-photo.svg",
+    "price": 23100,
+    "brand": "on",
+    "category": "スピード",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cloudswift4",
+    "name": "Cloudswift 4",
+    "image": "/images/no-photo.svg",
+    "price": 20900,
+    "brand": "on",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cloudx5",
+    "name": "CloudX5",
+    "image": "/images/no-photo.svg",
+    "price": 22000,
+    "brand": "on",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "deviate_nitro_4",
+    "name": "Deviate Nitro 4",
+    "image": "/images/no-photo.svg",
+    "midsole": "NITROFOAM + PWRPLATE",
+    "price": 22000,
+    "brand": "PUMA",
+    "category": "スピード",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "deviate_nitro_elite_4",
+    "name": "Deviate Nitro Elite 4",
+    "image": "/images/no-photo.svg",
+    "midsole": "NITROFOAM ELITE + カーボンPWRPLATE",
+    "price": 29700,
+    "brand": "PUMA",
+    "category": "レース",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "velocity_nitro_5",
+    "name": "Velocity Nitro 5",
+    "image": "/images/no-photo.svg",
+    "midsole": "NITROFOAM",
+    "price": 16500,
+    "brand": "PUMA",
+    "category": "デイリー",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "boston13",
+    "name": "ADIZERO BOSTON 13",
+    "image": "/images/no-photo.svg",
+    "midsole": "Lightstrike Pro + ENERGYRODS 2.0",
+    "price": 18700,
+    "brand": "adidas",
+    "category": "スピード",
+    "chartData": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
   // ほか追加したいだけ増やしてOK
 ];
 
@@ -2541,7 +3060,7 @@ shoes.forEach(shoe => {
   applyArticleRatings(shoe);
   const score = scores[shoe.id] || {};
   Object.entries(score.items || {}).forEach(([i, v]) => { shoe.chartData[i] = v; });
-  shoe.category = score.category || null;
+  shoe.category = score.category || shoe.category || null;
   shoe.rating = score.performance ?? null;
   shoe.value = score.value ?? null;
   shoe.estimate = shoe.rating == null ? estimates[shoe.id] ?? null : null;
