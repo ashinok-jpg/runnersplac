@@ -2445,7 +2445,7 @@ hostComment : {
   {
     "id": "speedgoat6",
     "name": "SPEEDGOAT 6",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/speedgoat6.jpg",
     "weight": 278,
     "midsole": "CMEVA",
     "drop": 4.9,
@@ -2458,7 +2458,7 @@ hostComment : {
   {
     "id": "mafatespeed4",
     "name": "MAFATE SPEED 4",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/mafatespeed4.jpg",
     "weight": 293,
     "midsole": "PROFLY+",
     "drop": 7.2,
@@ -2471,7 +2471,7 @@ hostComment : {
   {
     "id": "speedcross6",
     "name": "SPEEDCROSS 6",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/speedcross6.jpg",
     "weight": 296,
     "midsole": "EVA",
     "drop": 14.1,
@@ -2484,7 +2484,7 @@ hostComment : {
   {
     "id": "cascadia18",
     "name": "Cascadia 18",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cascadia18.jpg",
     "weight": 310,
     "midsole": "DNA LOFT v2",
     "drop": 8.8,
@@ -2497,7 +2497,7 @@ hostComment : {
   {
     "id": "trabucomax4",
     "name": "Trabuco Max 4",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/trabucomax4.jpg",
     "weight": 312,
     "midsole": "FF BLAST PLUS",
     "drop": 6.1,
@@ -2510,7 +2510,7 @@ hostComment : {
   {
     "id": "peregrine15",
     "name": "PEREGRINE 15",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/peregrine15.jpg",
     "weight": 266,
     "midsole": "PWRRUN",
     "drop": 3.7,
@@ -2523,7 +2523,7 @@ hostComment : {
   {
     "id": "pegasustrail5",
     "name": "PEGASUS TRAIL 5",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/pegasustrail5.jpg",
     "weight": 286,
     "midsole": "ReactX",
     "drop": 9.6,
@@ -2537,7 +2537,7 @@ hostComment : {
   {
     "id": "gelkayano33",
     "name": "GEL-KAYANO 33",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/gelkayano33.jpg",
     "price": 22000,
     "brand": "ASICS",
     "category": "デイリー",
@@ -2557,7 +2557,7 @@ hostComment : {
   {
     "id": "gelnimbus28",
     "name": "GEL-NIMBUS 28",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/gelnimbus28.jpg",
     "midsole": "FF BLAST PLUS + PureGEL",
     "price": 22000,
     "brand": "ASICS",
@@ -2578,7 +2578,7 @@ hostComment : {
   {
     "id": "gelcumulus28",
     "name": "GEL-CUMULUS 28",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/gelcumulus28.jpg",
     "midsole": "FF BLAST MAX + PureGEL",
     "price": 16500,
     "brand": "ASICS",
@@ -2599,7 +2599,7 @@ hostComment : {
   {
     "id": "superblast3",
     "name": "SUPERBLAST 3",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/superblast3.jpg",
     "midsole": "FF LEAP",
     "offset": "38.5/46.5",
     "price": 26400,
@@ -2621,7 +2621,7 @@ hostComment : {
   {
     "id": "gt200015",
     "name": "GT-2000 15",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/gt200015.jpg",
     "price": 16500,
     "brand": "ASICS",
     "category": "デイリー",
@@ -2641,7 +2641,7 @@ hostComment : {
   {
     "id": "magicspeed5",
     "name": "MAGIC SPEED 5",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/magicspeed5.jpg",
     "midsole": "FF LEAP + FF BLAST PLUS + カーボンプレート",
     "price": 19800,
     "brand": "ASICS",
@@ -2662,7 +2662,7 @@ hostComment : {
   {
     "id": "pegasus42",
     "name": "PEGASUS 42",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/pegasus42.jpg",
     "price": 17600,
     "brand": "NIKE",
     "category": "デイリー",
@@ -2682,7 +2682,7 @@ hostComment : {
   {
     "id": "x1080v15",
     "name": "1080 v15",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/x1080v15.jpg",
     "midsole": "INFINION",
     "price": 22000,
     "brand": "New Balance",
@@ -2703,7 +2703,7 @@ hostComment : {
   {
     "id": "elitev6",
     "name": "FuelCell SuperComp ELITE v6",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/elitev6.jpg",
     "midsole": "Infinion + カーボンプレート",
     "price": 31900,
     "brand": "New Balance",
@@ -2724,7 +2724,7 @@ hostComment : {
   {
     "id": "neovista3",
     "name": "NEO VISTA 3",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/neovista3.jpg",
     "price": 24200,
     "brand": "Mizuno",
     "category": "デイリー",
@@ -2744,7 +2744,7 @@ hostComment : {
   {
     "id": "rebellionflash3",
     "name": "WAVE REBELLION FLASH 3",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/rebellionflash3.jpg",
     "price": 20900,
     "brand": "Mizuno",
     "category": "スピード",
@@ -2764,7 +2764,7 @@ hostComment : {
   {
     "id": "clifton11",
     "name": "Clifton 11",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/clifton11.jpg",
     "price": 19800,
     "brand": "hoka",
     "category": "デイリー",
@@ -2784,7 +2784,7 @@ hostComment : {
   {
     "id": "mach7",
     "name": "Mach 7",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/mach7.jpg",
     "midsole": "スーパークリティカルEVA",
     "price": 17600,
     "brand": "hoka",
@@ -2805,7 +2805,7 @@ hostComment : {
   {
     "id": "rocketx3",
     "name": "Rocket X 3",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/rocketx3.jpg",
     "midsole": "PEBA + カーボンプレート",
     "price": 30800,
     "brand": "hoka",
@@ -2826,7 +2826,7 @@ hostComment : {
   {
     "id": "cloudmonster3",
     "name": "Cloudmonster 3",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cloudmonster3.jpg",
     "weight": 295,
     "drop": 6,
     "price": 24200,
@@ -2848,7 +2848,7 @@ hostComment : {
   {
     "id": "cloudmonster3hyper",
     "name": "Cloudmonster 3 Hyper",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cloudmonster3hyper.jpg",
     "midsole": "Helion HF",
     "price": 27500,
     "brand": "on",
@@ -2869,7 +2869,7 @@ hostComment : {
   {
     "id": "cloudboomstrike2",
     "name": "Cloudboom Strike 2",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cloudboomstrike2.jpg",
     "weight": 191,
     "midsole": "Helion HF + カーボンSpeedboard",
     "price": 35200,
@@ -2891,7 +2891,7 @@ hostComment : {
   {
     "id": "cloud6",
     "name": "Cloud 6",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cloud6.jpg",
     "price": 19800,
     "brand": "on",
     "category": "デイリー",
@@ -2911,7 +2911,7 @@ hostComment : {
   {
     "id": "cloudflow5",
     "name": "Cloudflow 5",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cloudflow5.jpg",
     "price": 23100,
     "brand": "on",
     "category": "スピード",
@@ -2931,7 +2931,7 @@ hostComment : {
   {
     "id": "cloudswift4",
     "name": "Cloudswift 4",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cloudswift4.jpg",
     "price": 20900,
     "brand": "on",
     "category": "デイリー",
@@ -2951,7 +2951,7 @@ hostComment : {
   {
     "id": "cloudx5",
     "name": "CloudX5",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/cloudx5.jpg",
     "price": 22000,
     "brand": "on",
     "category": "デイリー",
@@ -2971,7 +2971,7 @@ hostComment : {
   {
     "id": "deviate_nitro_4",
     "name": "Deviate Nitro 4",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/deviate_nitro_4.jpg",
     "midsole": "NITROFOAM + PWRPLATE",
     "price": 22000,
     "brand": "PUMA",
@@ -2992,7 +2992,7 @@ hostComment : {
   {
     "id": "deviate_nitro_elite_4",
     "name": "Deviate Nitro Elite 4",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/deviate_nitro_elite_4.jpg",
     "midsole": "NITROFOAM ELITE + カーボンPWRPLATE",
     "price": 29700,
     "brand": "PUMA",
@@ -3013,7 +3013,7 @@ hostComment : {
   {
     "id": "velocity_nitro_5",
     "name": "Velocity Nitro 5",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/velocity_nitro_5.jpg",
     "midsole": "NITROFOAM",
     "price": 16500,
     "brand": "PUMA",
@@ -3034,7 +3034,7 @@ hostComment : {
   {
     "id": "boston13",
     "name": "ADIZERO BOSTON 13",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/boston13.jpg",
     "midsole": "Lightstrike Pro + ENERGYRODS 2.0",
     "price": 18700,
     "brand": "adidas",
@@ -3056,7 +3056,7 @@ hostComment : {
   {
     "id": "trabuco14",
     "name": "TRABUCO 14",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/trabuco14.jpg",
     "price": 17600,
     "brand": "ASICS",
     "category": "トレイル",
@@ -3076,7 +3076,7 @@ hostComment : {
   {
     "id": "trabucomax5",
     "name": "Trabuco Max 5",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/trabucomax5.jpg",
     "price": 19800,
     "brand": "ASICS",
     "category": "トレイル",
@@ -3096,7 +3096,7 @@ hostComment : {
   {
     "id": "gt100015",
     "name": "GT-1000 15",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/gt100015.jpg",
     "price": 13200,
     "brand": "ASICS",
     "category": "デイリー",
@@ -3116,7 +3116,7 @@ hostComment : {
   {
     "id": "hyperspeed6",
     "name": "HYPER SPEED 6",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/hyperspeed6.jpg",
     "price": 12100,
     "brand": "ASICS",
     "category": "レース",
@@ -3136,7 +3136,7 @@ hostComment : {
   {
     "id": "noosatri16",
     "name": "NOOSA TRI 16",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/noosatri16.jpg",
     "price": 16500,
     "brand": "ASICS",
     "category": "デイリー",
@@ -3156,7 +3156,7 @@ hostComment : {
   {
     "id": "glideridemax2",
     "name": "GLIDERIDE MAX 2",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/glideridemax2.jpg",
     "price": 19800,
     "brand": "ASICS",
     "category": "デイリー",
@@ -3176,7 +3176,7 @@ hostComment : {
   {
     "id": "pegasusplus2",
     "name": "PEGASUS PLUS 2",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/pegasusplus2.jpg",
     "price": 22000,
     "brand": "NIKE",
     "category": "デイリー",
@@ -3196,7 +3196,7 @@ hostComment : {
   {
     "id": "winflo12",
     "name": "WINFLO 12",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/winflo12.jpg",
     "price": 13200,
     "brand": "NIKE",
     "category": "デイリー",
@@ -3216,7 +3216,7 @@ hostComment : {
   {
     "id": "revolution8",
     "name": "REVOLUTION 8",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/revolution8.jpg",
     "price": 7700,
     "brand": "NIKE",
     "category": "デイリー",
@@ -3236,7 +3236,7 @@ hostComment : {
   {
     "id": "downshifter14",
     "name": "DOWNSHIFTER 14",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/downshifter14.jpg",
     "price": 9900,
     "brand": "NIKE",
     "category": "デイリー",
@@ -3256,7 +3256,7 @@ hostComment : {
   {
     "id": "x860v15",
     "name": "Fresh Foam X 860 v15",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/x860v15.jpg",
     "price": 17930,
     "brand": "New Balance",
     "category": "デイリー",
@@ -3276,7 +3276,7 @@ hostComment : {
   {
     "id": "hierrov9",
     "name": "Fresh Foam X Hierro v9",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/hierrov9.jpg",
     "price": 19800,
     "brand": "New Balance",
     "category": "トレイル",
@@ -3296,7 +3296,7 @@ hostComment : {
   {
     "id": "wavesky9",
     "name": "WAVE SKY 9",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/wavesky9.jpg",
     "price": 20900,
     "brand": "Mizuno",
     "category": "デイリー",
@@ -3316,7 +3316,7 @@ hostComment : {
   {
     "id": "waveinspire22",
     "name": "WAVE INSPIRE 22",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/waveinspire22.jpg",
     "drop": 10,
     "price": 16500,
     "brand": "Mizuno",
@@ -3337,7 +3337,7 @@ hostComment : {
   {
     "id": "waveprophecy15",
     "name": "WAVE PROPHECY 15",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/waveprophecy15.jpg",
     "price": 26400,
     "brand": "Mizuno",
     "category": "デイリー",
@@ -3357,7 +3357,7 @@ hostComment : {
   {
     "id": "neozen2",
     "name": "MIZUNO NEO ZEN 2",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/neozen2.jpg",
     "price": 17600,
     "brand": "Mizuno",
     "category": "スピード",
@@ -3377,7 +3377,7 @@ hostComment : {
   {
     "id": "maximizer27",
     "name": "MAXIMIZER 27",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/maximizer27.jpg",
     "price": 6490,
     "brand": "Mizuno",
     "category": "デイリー",
@@ -3397,7 +3397,7 @@ hostComment : {
   {
     "id": "esperunzer3",
     "name": "ESPERUNZER 3",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/esperunzer3.jpg",
     "price": 6930,
     "brand": "Mizuno",
     "category": "デイリー",
@@ -3417,7 +3417,7 @@ hostComment : {
   {
     "id": "fast_r_nitro_elite_3",
     "name": "FAST-R Nitro Elite 3",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/fast_r_nitro_elite_3.jpg",
     "price": 38500,
     "brand": "PUMA",
     "category": "レース",
@@ -3437,7 +3437,7 @@ hostComment : {
   {
     "id": "magmax_nitro_2",
     "name": "MagMax Nitro 2",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/magmax_nitro_2.jpg",
     "price": 22000,
     "brand": "PUMA",
     "category": "デイリー",
@@ -3457,7 +3457,7 @@ hostComment : {
   {
     "id": "speedgoat7",
     "name": "SPEEDGOAT 7",
-    "image": "/images/no-photo.svg",
+    "image": "/images/shoes/speedgoat7.jpg",
     "price": 23100,
     "brand": "HOKA",
     "category": "トレイル",
