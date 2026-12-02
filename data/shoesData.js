@@ -157,7 +157,7 @@ hostComment : {
 {
   id: "geltrabuco13",
   name: "GEL-TRABUCO 13",
-  image: "/images/asics_asics_.jpg",
+  image: "/images/no-photo.svg",
   weight: 288,
   midsole: "",
   drop: 7,
@@ -1127,7 +1127,7 @@ hostComment : {
 {
   id: "arishiv4",
   name: "Fresh Foam Arishiv4",
-  image: "/images/newbalance_newbalance_.jpg",
+  image: "/images/35.jpg",
   weight: 242,
   midsole: "Fresh Foam",
   drop: 8,
@@ -1682,7 +1682,7 @@ hostComment : {
 {
   id: "cloudstratus3",
   name: "Cloudstratus 3",
-  image: "/images/on_on_.jpg",
+  image: "/images/no-photo.svg",
   weight: 290,
   midsole: "Helion + Speedboard",
   drop: 6,
@@ -1967,7 +1967,7 @@ hostComment : {
 {
   id: "rincon4",
   name: "Rincon 4",
-  image: "/images/hoka_.jpg",
+  image: "/images/hoka_26.jpg",
   weight: 228,
   midsole: "CMEVA",
   drop: 5,
