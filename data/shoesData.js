@@ -1362,7 +1362,7 @@ hostComment : {
   rating: 3.55,
   brand: "New Balance",
   chartData: [2, 3, 4.5, 4, 2.5, 3, 4, 4, 4, 3.5],
-  buyUrl: ""
+  buyUrl: "https://www.amazon.co.jp/s?k=New+Balance+MHANZR+v4&tag=260407-22"
 },
 {
   id: "waverider28",
@@ -2445,6 +2445,7 @@ hostComment : {
   {
     "id": "speedgoat6",
     "name": "SPEEDGOAT 6",
+    "buyUrl": "https://www.amazon.co.jp/s?k=HOKA+SPEEDGOAT+6&tag=260407-22",
     "image": "/images/shoes/speedgoat6.jpg",
     "weight": 278,
     "midsole": "CMEVA",
@@ -2458,6 +2459,7 @@ hostComment : {
   {
     "id": "mafatespeed4",
     "name": "MAFATE SPEED 4",
+    "buyUrl": "https://www.amazon.co.jp/s?k=HOKA+MAFATE+SPEED+4&tag=260407-22",
     "image": "/images/shoes/mafatespeed4.jpg",
     "weight": 293,
     "midsole": "PROFLY+",
@@ -2471,6 +2473,7 @@ hostComment : {
   {
     "id": "speedcross6",
     "name": "SPEEDCROSS 6",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Salomon+SPEEDCROSS+6&tag=260407-22",
     "image": "/images/shoes/speedcross6.jpg",
     "weight": 296,
     "midsole": "EVA",
@@ -2484,6 +2487,7 @@ hostComment : {
   {
     "id": "cascadia18",
     "name": "Cascadia 18",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Brooks+Cascadia+18&tag=260407-22",
     "image": "/images/shoes/cascadia18.jpg",
     "weight": 310,
     "midsole": "DNA LOFT v2",
@@ -2497,6 +2501,7 @@ hostComment : {
   {
     "id": "trabucomax4",
     "name": "Trabuco Max 4",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+Trabuco+Max+4&tag=260407-22",
     "image": "/images/shoes/trabucomax4.jpg",
     "weight": 312,
     "midsole": "FF BLAST PLUS",
@@ -2510,6 +2515,7 @@ hostComment : {
   {
     "id": "peregrine15",
     "name": "PEREGRINE 15",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Saucony+PEREGRINE+15&tag=260407-22",
     "image": "/images/shoes/peregrine15.jpg",
     "weight": 266,
     "midsole": "PWRRUN",
@@ -2523,6 +2529,7 @@ hostComment : {
   {
     "id": "pegasustrail5",
     "name": "PEGASUS TRAIL 5",
+    "buyUrl": "https://www.amazon.co.jp/s?k=NIKE+PEGASUS+TRAIL+5&tag=260407-22",
     "image": "/images/shoes/pegasustrail5.jpg",
     "weight": 286,
     "midsole": "ReactX",
@@ -2537,6 +2544,7 @@ hostComment : {
   {
     "id": "gelkayano33",
     "name": "GEL-KAYANO 33",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+GEL-KAYANO+33&tag=260407-22",
     "image": "/images/shoes/gelkayano33.jpg",
     "price": 22000,
     "brand": "ASICS",
@@ -2557,6 +2565,7 @@ hostComment : {
   {
     "id": "gelnimbus28",
     "name": "GEL-NIMBUS 28",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+GEL-NIMBUS+28&tag=260407-22",
     "image": "/images/shoes/gelnimbus28.jpg",
     "midsole": "FF BLAST PLUS + PureGEL",
     "price": 22000,
@@ -2578,6 +2587,7 @@ hostComment : {
   {
     "id": "gelcumulus28",
     "name": "GEL-CUMULUS 28",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+GEL-CUMULUS+28&tag=260407-22",
     "image": "/images/shoes/gelcumulus28.jpg",
     "midsole": "FF BLAST MAX + PureGEL",
     "price": 16500,
@@ -2599,6 +2609,7 @@ hostComment : {
   {
     "id": "superblast3",
     "name": "SUPERBLAST 3",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+SUPERBLAST+3&tag=260407-22",
     "image": "/images/shoes/superblast3.jpg",
     "midsole": "FF LEAP",
     "offset": "38.5/46.5",
@@ -2621,6 +2632,7 @@ hostComment : {
   {
     "id": "gt200015",
     "name": "GT-2000 15",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+GT-2000+15&tag=260407-22",
     "image": "/images/shoes/gt200015.jpg",
     "price": 16500,
     "brand": "ASICS",
@@ -2641,6 +2653,7 @@ hostComment : {
   {
     "id": "magicspeed5",
     "name": "MAGIC SPEED 5",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+MAGIC+SPEED+5&tag=260407-22",
     "image": "/images/shoes/magicspeed5.jpg",
     "midsole": "FF LEAP + FF BLAST PLUS + カーボンプレート",
     "price": 19800,
@@ -2662,6 +2675,7 @@ hostComment : {
   {
     "id": "pegasus42",
     "name": "PEGASUS 42",
+    "buyUrl": "https://www.amazon.co.jp/s?k=NIKE+PEGASUS+42&tag=260407-22",
     "image": "/images/shoes/pegasus42.jpg",
     "price": 17600,
     "brand": "NIKE",
@@ -2682,6 +2696,7 @@ hostComment : {
   {
     "id": "x1080v15",
     "name": "1080 v15",
+    "buyUrl": "https://www.amazon.co.jp/s?k=New+Balance+1080+v15&tag=260407-22",
     "image": "/images/shoes/x1080v15.jpg",
     "midsole": "INFINION",
     "price": 22000,
@@ -2703,6 +2718,7 @@ hostComment : {
   {
     "id": "elitev6",
     "name": "FuelCell SuperComp ELITE v6",
+    "buyUrl": "https://www.amazon.co.jp/s?k=New+Balance+FuelCell+SuperComp+ELITE+v6&tag=260407-22",
     "image": "/images/shoes/elitev6.jpg",
     "midsole": "Infinion + カーボンプレート",
     "price": 31900,
@@ -2724,6 +2740,7 @@ hostComment : {
   {
     "id": "neovista3",
     "name": "NEO VISTA 3",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+NEO+VISTA+3&tag=260407-22",
     "image": "/images/shoes/neovista3.jpg",
     "price": 24200,
     "brand": "Mizuno",
@@ -2744,6 +2761,7 @@ hostComment : {
   {
     "id": "rebellionflash3",
     "name": "WAVE REBELLION FLASH 3",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+WAVE+REBELLION+FLASH+3&tag=260407-22",
     "image": "/images/shoes/rebellionflash3.jpg",
     "price": 20900,
     "brand": "Mizuno",
@@ -2764,6 +2782,7 @@ hostComment : {
   {
     "id": "clifton11",
     "name": "Clifton 11",
+    "buyUrl": "https://www.amazon.co.jp/s?k=HOKA+Clifton+11&tag=260407-22",
     "image": "/images/shoes/clifton11.jpg",
     "price": 19800,
     "brand": "hoka",
@@ -2784,6 +2803,7 @@ hostComment : {
   {
     "id": "mach7",
     "name": "Mach 7",
+    "buyUrl": "https://www.amazon.co.jp/s?k=HOKA+Mach+7&tag=260407-22",
     "image": "/images/shoes/mach7.jpg",
     "midsole": "スーパークリティカルEVA",
     "price": 17600,
@@ -2805,6 +2825,7 @@ hostComment : {
   {
     "id": "rocketx3",
     "name": "Rocket X 3",
+    "buyUrl": "https://www.amazon.co.jp/s?k=HOKA+Rocket+X+3&tag=260407-22",
     "image": "/images/shoes/rocketx3.jpg",
     "midsole": "PEBA + カーボンプレート",
     "price": 30800,
@@ -2826,6 +2847,7 @@ hostComment : {
   {
     "id": "cloudmonster3",
     "name": "Cloudmonster 3",
+    "buyUrl": "https://www.amazon.co.jp/s?k=On+Cloudmonster+3&tag=260407-22",
     "image": "/images/shoes/cloudmonster3.jpg",
     "weight": 295,
     "drop": 6,
@@ -2848,6 +2870,7 @@ hostComment : {
   {
     "id": "cloudmonster3hyper",
     "name": "Cloudmonster 3 Hyper",
+    "buyUrl": "https://www.amazon.co.jp/s?k=On+Cloudmonster+3+Hyper&tag=260407-22",
     "image": "/images/shoes/cloudmonster3hyper.jpg",
     "midsole": "Helion HF",
     "price": 27500,
@@ -2869,6 +2892,7 @@ hostComment : {
   {
     "id": "cloudboomstrike2",
     "name": "Cloudboom Strike 2",
+    "buyUrl": "https://www.amazon.co.jp/s?k=On+Cloudboom+Strike+2&tag=260407-22",
     "image": "/images/shoes/cloudboomstrike2.jpg",
     "weight": 191,
     "midsole": "Helion HF + カーボンSpeedboard",
@@ -2891,6 +2915,7 @@ hostComment : {
   {
     "id": "cloud6",
     "name": "Cloud 6",
+    "buyUrl": "https://www.amazon.co.jp/s?k=On+Cloud+6&tag=260407-22",
     "image": "/images/shoes/cloud6.jpg",
     "price": 19800,
     "brand": "on",
@@ -2911,6 +2936,7 @@ hostComment : {
   {
     "id": "cloudflow5",
     "name": "Cloudflow 5",
+    "buyUrl": "https://www.amazon.co.jp/s?k=On+Cloudflow+5&tag=260407-22",
     "image": "/images/shoes/cloudflow5.jpg",
     "price": 23100,
     "brand": "on",
@@ -2931,6 +2957,7 @@ hostComment : {
   {
     "id": "cloudswift4",
     "name": "Cloudswift 4",
+    "buyUrl": "https://www.amazon.co.jp/s?k=On+Cloudswift+4&tag=260407-22",
     "image": "/images/shoes/cloudswift4.jpg",
     "price": 20900,
     "brand": "on",
@@ -2951,6 +2978,7 @@ hostComment : {
   {
     "id": "cloudx5",
     "name": "CloudX5",
+    "buyUrl": "https://www.amazon.co.jp/s?k=On+CloudX5&tag=260407-22",
     "image": "/images/shoes/cloudx5.jpg",
     "price": 22000,
     "brand": "on",
@@ -2971,6 +2999,7 @@ hostComment : {
   {
     "id": "deviate_nitro_4",
     "name": "Deviate Nitro 4",
+    "buyUrl": "https://www.amazon.co.jp/s?k=PUMA+Deviate+Nitro+4&tag=260407-22",
     "image": "/images/shoes/deviate_nitro_4.jpg",
     "midsole": "NITROFOAM + PWRPLATE",
     "price": 22000,
@@ -2992,6 +3021,7 @@ hostComment : {
   {
     "id": "deviate_nitro_elite_4",
     "name": "Deviate Nitro Elite 4",
+    "buyUrl": "https://www.amazon.co.jp/s?k=PUMA+Deviate+Nitro+Elite+4&tag=260407-22",
     "image": "/images/shoes/deviate_nitro_elite_4.jpg",
     "midsole": "NITROFOAM ELITE + カーボンPWRPLATE",
     "price": 29700,
@@ -3013,6 +3043,7 @@ hostComment : {
   {
     "id": "velocity_nitro_5",
     "name": "Velocity Nitro 5",
+    "buyUrl": "https://www.amazon.co.jp/s?k=PUMA+Velocity+Nitro+5&tag=260407-22",
     "image": "/images/shoes/velocity_nitro_5.jpg",
     "midsole": "NITROFOAM",
     "price": 16500,
@@ -3034,6 +3065,7 @@ hostComment : {
   {
     "id": "boston13",
     "name": "ADIZERO BOSTON 13",
+    "buyUrl": "https://www.amazon.co.jp/s?k=adidas+ADIZERO+BOSTON+13&tag=260407-22",
     "image": "/images/shoes/boston13.jpg",
     "midsole": "Lightstrike Pro + ENERGYRODS 2.0",
     "price": 18700,
@@ -3056,6 +3088,7 @@ hostComment : {
   {
     "id": "trabuco14",
     "name": "TRABUCO 14",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+TRABUCO+14&tag=260407-22",
     "image": "/images/shoes/trabuco14.jpg",
     "price": 17600,
     "brand": "ASICS",
@@ -3076,6 +3109,7 @@ hostComment : {
   {
     "id": "trabucomax5",
     "name": "Trabuco Max 5",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+Trabuco+Max+5&tag=260407-22",
     "image": "/images/shoes/trabucomax5.jpg",
     "price": 19800,
     "brand": "ASICS",
@@ -3096,6 +3130,7 @@ hostComment : {
   {
     "id": "gt100015",
     "name": "GT-1000 15",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+GT-1000+15&tag=260407-22",
     "image": "/images/shoes/gt100015.jpg",
     "price": 13200,
     "brand": "ASICS",
@@ -3116,6 +3151,7 @@ hostComment : {
   {
     "id": "hyperspeed6",
     "name": "HYPER SPEED 6",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+HYPER+SPEED+6&tag=260407-22",
     "image": "/images/shoes/hyperspeed6.jpg",
     "price": 12100,
     "brand": "ASICS",
@@ -3136,6 +3172,7 @@ hostComment : {
   {
     "id": "noosatri16",
     "name": "NOOSA TRI 16",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+NOOSA+TRI+16&tag=260407-22",
     "image": "/images/shoes/noosatri16.jpg",
     "price": 16500,
     "brand": "ASICS",
@@ -3156,6 +3193,7 @@ hostComment : {
   {
     "id": "glideridemax2",
     "name": "GLIDERIDE MAX 2",
+    "buyUrl": "https://www.amazon.co.jp/s?k=ASICS+GLIDERIDE+MAX+2&tag=260407-22",
     "image": "/images/shoes/glideridemax2.jpg",
     "price": 19800,
     "brand": "ASICS",
@@ -3176,6 +3214,7 @@ hostComment : {
   {
     "id": "pegasusplus2",
     "name": "PEGASUS PLUS 2",
+    "buyUrl": "https://www.amazon.co.jp/s?k=NIKE+PEGASUS+PLUS+2&tag=260407-22",
     "image": "/images/shoes/pegasusplus2.jpg",
     "price": 22000,
     "brand": "NIKE",
@@ -3196,6 +3235,7 @@ hostComment : {
   {
     "id": "winflo12",
     "name": "WINFLO 12",
+    "buyUrl": "https://www.amazon.co.jp/s?k=NIKE+WINFLO+12&tag=260407-22",
     "image": "/images/shoes/winflo12.jpg",
     "price": 13200,
     "brand": "NIKE",
@@ -3216,6 +3256,7 @@ hostComment : {
   {
     "id": "revolution8",
     "name": "REVOLUTION 8",
+    "buyUrl": "https://www.amazon.co.jp/s?k=NIKE+REVOLUTION+8&tag=260407-22",
     "image": "/images/shoes/revolution8.jpg",
     "price": 7700,
     "brand": "NIKE",
@@ -3236,6 +3277,7 @@ hostComment : {
   {
     "id": "downshifter14",
     "name": "DOWNSHIFTER 14",
+    "buyUrl": "https://www.amazon.co.jp/s?k=NIKE+DOWNSHIFTER+14&tag=260407-22",
     "image": "/images/shoes/downshifter14.jpg",
     "price": 9900,
     "brand": "NIKE",
@@ -3256,6 +3298,7 @@ hostComment : {
   {
     "id": "x860v15",
     "name": "Fresh Foam X 860 v15",
+    "buyUrl": "https://www.amazon.co.jp/s?k=New+Balance+Fresh+Foam+X+860+v15&tag=260407-22",
     "image": "/images/shoes/x860v15.jpg",
     "price": 17930,
     "brand": "New Balance",
@@ -3276,6 +3319,7 @@ hostComment : {
   {
     "id": "hierrov9",
     "name": "Fresh Foam X Hierro v9",
+    "buyUrl": "https://www.amazon.co.jp/s?k=New+Balance+Fresh+Foam+X+Hierro+v9&tag=260407-22",
     "image": "/images/shoes/hierrov9.jpg",
     "price": 19800,
     "brand": "New Balance",
@@ -3296,6 +3340,7 @@ hostComment : {
   {
     "id": "wavesky9",
     "name": "WAVE SKY 9",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+WAVE+SKY+9&tag=260407-22",
     "image": "/images/shoes/wavesky9.jpg",
     "price": 20900,
     "brand": "Mizuno",
@@ -3316,6 +3361,7 @@ hostComment : {
   {
     "id": "waveinspire22",
     "name": "WAVE INSPIRE 22",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+WAVE+INSPIRE+22&tag=260407-22",
     "image": "/images/shoes/waveinspire22.jpg",
     "drop": 10,
     "price": 16500,
@@ -3337,6 +3383,7 @@ hostComment : {
   {
     "id": "waveprophecy15",
     "name": "WAVE PROPHECY 15",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+WAVE+PROPHECY+15&tag=260407-22",
     "image": "/images/shoes/waveprophecy15.jpg",
     "price": 26400,
     "brand": "Mizuno",
@@ -3357,6 +3404,7 @@ hostComment : {
   {
     "id": "neozen2",
     "name": "MIZUNO NEO ZEN 2",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+NEO+ZEN+2&tag=260407-22",
     "image": "/images/shoes/neozen2.jpg",
     "price": 17600,
     "brand": "Mizuno",
@@ -3377,6 +3425,7 @@ hostComment : {
   {
     "id": "maximizer27",
     "name": "MAXIMIZER 27",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+MAXIMIZER+27&tag=260407-22",
     "image": "/images/shoes/maximizer27.jpg",
     "price": 6490,
     "brand": "Mizuno",
@@ -3397,6 +3446,7 @@ hostComment : {
   {
     "id": "esperunzer3",
     "name": "ESPERUNZER 3",
+    "buyUrl": "https://www.amazon.co.jp/s?k=Mizuno+ESPERUNZER+3&tag=260407-22",
     "image": "/images/shoes/esperunzer3.jpg",
     "price": 6930,
     "brand": "Mizuno",
@@ -3417,6 +3467,7 @@ hostComment : {
   {
     "id": "fast_r_nitro_elite_3",
     "name": "FAST-R Nitro Elite 3",
+    "buyUrl": "https://www.amazon.co.jp/s?k=PUMA+FAST-R+Nitro+Elite+3&tag=260407-22",
     "image": "/images/shoes/fast_r_nitro_elite_3.jpg",
     "price": 38500,
     "brand": "PUMA",
@@ -3437,6 +3488,7 @@ hostComment : {
   {
     "id": "magmax_nitro_2",
     "name": "MagMax Nitro 2",
+    "buyUrl": "https://www.amazon.co.jp/s?k=PUMA+MagMax+Nitro+2&tag=260407-22",
     "image": "/images/shoes/magmax_nitro_2.jpg",
     "price": 22000,
     "brand": "PUMA",
@@ -3457,6 +3509,7 @@ hostComment : {
   {
     "id": "speedgoat7",
     "name": "SPEEDGOAT 7",
+    "buyUrl": "https://www.amazon.co.jp/s?k=HOKA+SPEEDGOAT+7&tag=260407-22",
     "image": "/images/shoes/speedgoat7.jpg",
     "price": 23100,
     "brand": "HOKA",
