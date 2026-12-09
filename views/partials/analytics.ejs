@@ -5,4 +5,37 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-E2V49FQSMX');
+
+  // 購入リンク（Amazon・楽天・Yahoo!ショッピングなど）のクリックを GA4 に送る。
+  // GA4 では「purchase_link_click」というイベント名で、shop（お店）ごとに数えられる。
+  (function () {
+    var SHOPS = [
+      { shop: 'amazon', re: /(^|\.)(amazon\.co\.jp|amazon\.com|amzn\.to|amzn\.asia|link\.amazon)$/ },
+      { shop: 'rakuten', re: /(^|\.)(rakuten\.co\.jp|r10\.to)$/ },
+      { shop: 'yahoo', re: /(^|\.)(shopping\.yahoo\.co\.jp|ck\.jp\.ap\.valuecommerce\.com)$/ },
+      { shop: 'other_affiliate', re: /(^|\.)(px\.a8\.net|af\.moshimo\.com)$/ }
+    ];
+    function shopOf(a) {
+      var host = (a.hostname || '').toLowerCase();
+      for (var i = 0; i < SHOPS.length; i++) {
+        if (SHOPS[i].re.test(host)) return SHOPS[i].shop;
+      }
+      // お店のドメインでなくても、購入ボタンとして作ったリンクは数える
+      if (a.matches && a.matches('.buy-btn, .btn.buy') && host && host !== location.hostname) return 'other';
+      return null;
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var shop = shopOf(a);
+      if (!shop) return;
+      gtag('event', 'purchase_link_click', {
+        shop: shop,
+        link_url: a.href,
+        link_text: (a.textContent || '').trim().slice(0, 100),
+        page_path: location.pathname,
+        transport_type: 'beacon'
+      });
+    }, true);
+  })();
 </script>
